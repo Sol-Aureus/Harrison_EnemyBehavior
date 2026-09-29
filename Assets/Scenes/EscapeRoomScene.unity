@@ -2572,6 +2572,8 @@ MonoBehaviour:
   m_BlackboardVariableOverridesList:
   - rid: 210150333133357203
   - rid: 210150333133357204
+  - rid: 210150334543167669
+  - rid: 210150334543167670
   m_OriginalGraph: {fileID: 0}
   m_IsInitialised: 0
   m_IsStarted: 0
@@ -2598,6 +2600,22 @@ MonoBehaviour:
         - {fileID: 1504775876}
         - {fileID: 382468093}
         - {fileID: 769197762}
+    - rid: 210150334543167669
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 12955451455282563837
+          m_Value1: 1498806901424760915
+        Name: ConeAperture
+        m_Value: 0.5
+    - rid: 210150334543167670
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 5814997865586684851
+          m_Value1: 16605579941185435664
+        Name: VisonRange
+        m_Value: 10
 --- !u!1 &1186681311
 GameObject:
   m_ObjectHideFlags: 0
