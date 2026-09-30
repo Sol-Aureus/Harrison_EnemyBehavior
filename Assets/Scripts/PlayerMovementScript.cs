@@ -47,8 +47,8 @@ public class PlayerMovementScript : MonoBehaviour
     /// </summary>
     private Vector3 playerVelocity = Vector3.zero;
 
-    private bool isCrouching = false;
-    private bool isSprinting = false;
+    public bool isCrouching = false;
+    public bool isSprinting = false;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

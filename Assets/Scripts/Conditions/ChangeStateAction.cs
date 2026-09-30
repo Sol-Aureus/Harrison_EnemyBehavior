@@ -13,7 +13,7 @@ public partial class ChangeStateAction : Action
 
     protected override Status OnStart()
     {
-        CurrentState = NewState;
+        CurrentState.Value = NewState.Value;
         return Status.Running;
     }
 

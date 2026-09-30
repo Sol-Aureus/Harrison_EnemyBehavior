@@ -6,5 +6,6 @@ public enum EnemyState
 {
 	Patroling,
 	Suspicious,
-	Alerted
+	Alerted,
+	Searching
 }
