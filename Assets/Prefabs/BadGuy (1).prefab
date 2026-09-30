@@ -164,6 +164,10 @@ MonoBehaviour:
   - rid: 7017335694709752486
   - rid: 7017335694709752490
   - rid: 7017335695139668789
+  - rid: 7017335696100426744
+  - rid: 7017335696100426745
+  - rid: 7017335696100426746
+  - rid: 7017335696100426747
   m_OriginalGraph: {fileID: 0}
   m_IsInitialised: 0
   m_IsStarted: 0
@@ -266,6 +270,38 @@ MonoBehaviour:
           m_Value1: 15412931680966571644
         Name: HearingRange
         m_Value: 3
+    - rid: 7017335696100426744
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Material, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1435172714114457804
+          m_Value1: 7951498596295469281
+        Name: PatrolMat
+        m_Value: {fileID: 2100000, guid: 0876e75a50179ad4c9ad5f23b72b6c92, type: 2}
+    - rid: 7017335696100426745
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Material, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 8808564160413065750
+          m_Value1: 591354534949850400
+        Name: AlertMat
+        m_Value: {fileID: 2100000, guid: a97e69551eea2414ab29c3ac6967fd99, type: 2}
+    - rid: 7017335696100426746
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Material, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 2753976338562561591
+          m_Value1: 9027988901665367564
+        Name: SusMat
+        m_Value: {fileID: 2100000, guid: fc38b58fbb949694d831b85794b31cfa, type: 2}
+    - rid: 7017335696100426747
+      type: {class: 'BlackboardVariable`1[[UnityEngine.Material, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 2777335982871729530
+          m_Value1: 8786976024399775831
+        Name: SearchMat
+        m_Value: {fileID: 2100000, guid: c9746bfe24546f243aedcc2065e42a3e, type: 2}
 --- !u!1 &3388759629670729902
 GameObject:
   m_ObjectHideFlags: 0

@@ -390,6 +390,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: managedReferences[210150334543167669].m_Value
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
       propertyPath: managedReferences[210150334543167670].m_Value
       value: 12
       objectReference: {fileID: 0}
@@ -3570,6 +3574,10 @@ PrefabInstance:
       value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: managedReferences[7017335691705581959].m_Value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
       propertyPath: managedReferences[7017335694709752486].m_Value
       value: 6
       objectReference: {fileID: 0}
@@ -3593,6 +3601,54 @@ PrefabInstance:
       propertyPath: 'managedReferences[210150333133357204].m_Value.Array.data[3]'
       value: 
       objectReference: {fileID: 505978797}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[0]'
+      value: 
+      objectReference: {fileID: 505978797}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[1]'
+      value: 
+      objectReference: {fileID: 587330040}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[2]'
+      value: 
+      objectReference: {fileID: 379149603}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[3]'
+      value: 
+      objectReference: {fileID: 623926302}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[4]'
+      value: 
+      objectReference: {fileID: 2134862562}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[5]'
+      value: 
+      objectReference: {fileID: 1402854092}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[6]'
+      value: 
+      objectReference: {fileID: 254928345}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[7]'
+      value: 
+      objectReference: {fileID: 684099725}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[8]'
+      value: 
+      objectReference: {fileID: 769197762}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[9]'
+      value: 
+      objectReference: {fileID: 382468093}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[10]'
+      value: 
+      objectReference: {fileID: 1504775876}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: 'managedReferences[7017335694709752490].m_Value.Array.data[11]'
+      value: 
+      objectReference: {fileID: 725799174}
     - target: {fileID: 1198825554842806424, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
       propertyPath: m_Name
       value: BadGuy (3)
@@ -5412,6 +5468,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: managedReferences[210150334543167669].m_Value
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: managedReferences[210150334543167670].m_Value
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
+      propertyPath: managedReferences[7017335691705581959].m_Value
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 834763285108937113, guid: 23e05c71d6a70d544a5ae29f02ee7c1f, type: 3}
       propertyPath: 'managedReferences[210150333133357204].m_Value.Array.data[0]'
       value: 
